@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.10.0
+
+Chats like ChatGPT, one approval instead of two, and the browser extension inside the app.
+
+- **Chats like ChatGPT:** every Bot has a New chat and its past chats in the sidebar tree. Delete a chat from its header. The Bot remembers earlier chats and its memory.
+- **Approvals: Ask me first / Automatic** in the chat composer. Automatic still asks before anything irreversible or that spends money.
+- **No double approval:** an action approved in the chat, and read-only actions (screenshot, reading files), are not asked again on this computer. This fixes `desk_computer__screenshot` hanging.
+- **Browser extension in the app:** MCP page → Browser extension. "Open in Chrome / Edge" copies the extension to the app's workspace folder, copies its path and opens the extensions page (Developer mode → Load unpacked → paste). The signed-in browsers are listed. With the extension in several browsers, each one has its own tools, so a Bot controls the browser you ask for.
+- Computer control (screen, mouse, keyboard) is on by default for new installs.
+- Fixes: Stop really stops the task; the Bots page no longer locks after an approval; a pending approval shows again when you reopen a chat; a streaming answer no longer shows twice; Claude Code / Codex answers are retried if the network drops, and up to 3 tasks run at once per client.
+
 ## 1.9.0
 
 A simpler app: Agent apps are gone from the desktop.
