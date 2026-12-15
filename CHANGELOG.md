@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.0
+
+Your Bots in the app, run by aiagent3 cloud, Claude Code or Codex, with answers that stream in.
+
+- **Bots, in the app.** A new Bots page replaces the web workspace: your Bots on the left, each with where it runs and its model. Chat with full history, see past tasks under History, and define a Bot in three steps: name and job, who runs it (aiagent3 cloud on api14, Claude Code or Codex, with whether that client is connected on this computer), and the model.
+- **Claude Code and Codex run directly.** Connect them under AI clients; Bots set to them run on this computer: the app starts Claude Code or Codex itself and the answer streams into the app and the web chat. No MCP setup and no loop command. Pause, resume or disconnect here or on the web (Workers).
+- **The right models.** Claude Code Bots offer Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2; Codex Bots offer the models your ChatGPT account can use.
+- **Updates in the background.** New versions download by themselves and the app restarts into them when no Bot task, approval or terminal is running. About still offers "Restart now".
+- **A new icon** for the app and the tray.
+
 ## 1.5.0
 
 A clearer menu, and Claude Code and Codex on your computer as AI clients.
