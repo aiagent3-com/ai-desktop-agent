@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.0
+
+A clearer menu, and Claude Code and Codex on your computer as AI clients.
+
+- **Menu on the left.** Every area of the app is in one sidebar: Work (digital twins, agent apps), This computer (AI clients, MCP and workers, local approvals) and aiagent3 (web workspace, about), with your account state at the bottom. Areas that need your account are marked; choosing one asks you to sign in.
+- **AI clients.** See whether Claude Code and Codex are installed, signed in to their own AI service and connected to aiagent3. The next step is one button: install, sign in, or connect. "Test" sends a one-word question to prove the AI service works from this computer. Connected clients take your twins' and boards' cards, even when the platform AI is not connected.
+
 ## 1.4.0
 
 An About page with remote updates, and no sign-in screen at start.
