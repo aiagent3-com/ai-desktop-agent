@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.12.0
+
+Full control over your Bots, workers and their Kanban boards on this computer.
+
+- **Kanban boards in the app:** the AI clients page shows the boards of this computer's Bots (Doing, To do, Review per Bot). Every 2 minutes (you choose the interval, or turn it off; Check now does it at once) finished cards close and each free Bot starts its next To do card. A card waiting for your reply waits for you.
+- **Stop at once:** every task in the "In use now" bar has Stop; Stop on the Bots page also ends the Claude Code / Codex process right away.
+- **Pause everything:** one switch in the sidebar. Local tools refuse and Claude Code / Codex take no new tasks; running tasks go on until you stop them.
+- **Workers:** each AI client shows the Bots it runs on this computer (with their agents) and every task it runs now, each with Stop.
+
 ## 1.11.0
 
 The app is about your Bots on this computer, and shows live when they use it.
