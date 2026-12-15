@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.13.0
+
+The Chrome extension gets its own page, and each extension its own name.
+
+- **Chrome extension in the sidebar:** a page of its own lists your extensions by name, code and MCP server, online or not, and adds the built-in extension to Chrome or Edge.
+- **Each extension has its own name:** the extension (now 1.2.0) makes a code once, like A7K2, and is named after it: "Chrome A7K2". Its toolbar popup shows the same name and code, so you can match them. Its MCP server is `chrome-a7k2` and Bots call its tools as `desk_chrome_a7k2__*`, so an action there is plainly done in Chrome. Ask a Bot to work in "Chrome A7K2" and it uses that browser.
+- **One Chrome MCP:** the "Chrome (your sessions)" entry is gone from the MCP catalog; the built-in extension is the Chrome MCP.
+- An extension signed in before 1.2.0 keeps its old name until you sign out and in again from its popup (after reloading it on the extensions page).
+
 ## 1.12.0
 
 Full control over your Bots, workers and their Kanban boards on this computer.
