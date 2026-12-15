@@ -20,6 +20,7 @@ An AI desktop agent is an AI assistant that does real work on a computer instead
 
 ## Features
 
+- **Digital twins:** import a twin file from aiagent3.com and each twin opens in its own tab with its Kanban board, a terminal with Claude CLI and Codex CLI, its rules, models and limits.
 - **AI agents (Bots):** ask in plain words; every step is shown live.
 - **Computer use, with your permission:** commands and files only in the folders you allow; you can pause or remove access at any time.
 - **Approvals:** actions that cannot be undone wait for your OK, from a local approvals window.
