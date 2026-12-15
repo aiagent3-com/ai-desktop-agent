@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.7.0
+
+Clear errors, a Bots tree with chat history, and Bot import/export.
+
+- **Real error messages.** When Claude Code or Codex cannot answer, the chat now shows the client's own error under the reply (for example "this model is not supported with a ChatGPT account"), in the app and on the web, instead of a general message.
+- **Models that work.** A model your Codex account refuses is removed from the Bot's model list, so it is not offered again.
+- **Bots as themselves.** Claude Code and Codex run your Bots without your own personal hooks, plugins, MCP servers and CLAUDE.md, so answers follow the Bot's job.
+- **Errors in the console.** Every error of the app (aiagent3 calls, Claude Code / Codex runs, updates) is written to the console: press F12 or Ctrl+Shift+I.
+- **Bots tree.** The Bots list is a tree: open a Bot to see its chat history under it, with each task's status; click one to jump to its answer.
+- **Import / Export.** "Import" next to "New Bot" creates a Bot from a Bot file with all its settings (name, job, label, color, who runs it, model); "Export" saves a Bot to a file.
+
 ## 1.6.0
 
 Your Bots in the app, run by aiagent3 cloud, Claude Code or Codex, with answers that stream in.
