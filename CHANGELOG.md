@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8.0
+
+Bots that act through aiagent3's MCP tools, with agents, their own computer, and visible thinking.
+
+- **Full control through MCP.** Claude Code and Codex Bots now reach every aiagent3 tool through one MCP server: boards (cards, comments), computer control, Chrome, your MCP apps and connectors, and handing work to another Bot. Each call goes through your approvals; one that needs a decision waits for it instead of failing, and you can allow or deny it right in the chat.
+- **Thinking, live.** Claude Code Bots stream their thinking into a collapsible "Thinking" block, in the app and on the web. Codex does not share its reasoning text.
+- **Tool cards.** Every tool call shows as a card under the reply, with its result.
+- **One computer per Bot.** A Claude Code or Codex Bot belongs to one computer: the first one that answers it is saved, and you can change it in the Bot's settings (app or web). Schedules and handoffs from the web run on that computer.
+- **Agents inside a Bot.** Define up to 8 agents per Bot: name, when to use it, instructions, and which MCP servers it may reach. On Claude Code they run as real subagents limited to those servers. Bot files carry the agents too.
+- **MCP servers in view.** The Bot form lists the MCP servers the Bot uses, with their tools.
+- **Fix:** Codex Bots failed to start on Windows when Codex was installed under "Program Files".
+
 ## 1.7.0
 
 Clear errors, a Bots tree with chat history, and Bot import/export.
