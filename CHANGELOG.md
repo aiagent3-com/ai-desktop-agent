@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0
+
+A simpler app: Agent apps are gone from the desktop.
+
+- **Agent apps removed.** The "Agent apps" page, its agent windows and the "Open in desktop app" links are removed. The sidebar now holds Bots, Digital twins, AI clients, MCP & workers, Local approvals and About. Agent apps stay on aiagent3.com.
+
 ## 1.8.0
 
 Bots that act through aiagent3's MCP tools, with agents, their own computer, and visible thinking.
