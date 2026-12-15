@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.14.0
+
+Use your Chrome from the chat, manage your extensions, and steadier Kanban.
+
+- **Chrome from the chat:** pick one of your connected Chrome extensions ("Chrome A7K2") under the message, and the Bot works in that browser. "Add a Chrome extension…" opens the extension page.
+- **Manage extensions:** rename them (the code stays in the name, so it still matches the popup) and remove them from your account. Old "Chrome on Windows" names become "Chrome A7K2" by themselves; a name you gave is kept.
+- **Kanban:** tasks are written in your account's language; only Bots whose Claude Code / Codex is connected on this computer advance (the others say why their cards wait); nothing new starts while everything is paused, and resuming advances at once; a card opens its board on aiagent3.com.
+- **Sign-in:** when this computer is removed or signed out on the web, the app signs out right away.
+
 ## 1.13.0
 
 The Chrome extension gets its own page, and each extension its own name.
