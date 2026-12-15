@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0
+
+Look around first, sign in when you need to.
+
+- **Fixed: signing in from the desktop app.** The sign-in link coming back from the browser was dropped, so the app never connected. It now connects as soon as you approve this computer on aiagent3.com.
+- **Opens on a demo.** Without an account the app shows a demo digital twin with a sample Kanban board. The sign-in dialog appears only when you do something: import a twin, add or move a card, open the terminal or another page.
+- **Get started on aiagent3.com.** A step-by-step page (account, digital twin file, desktop app) that links to the app.
+
 ## 1.1.0
 
 Digital twins: your digital workforce, controlled from your desktop.
