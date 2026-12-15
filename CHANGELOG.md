@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+An About page with remote updates, and no sign-in screen at start.
+
+- **About.** Open it from the header or the tray menu, signed in or not: version, build, release channel, Electron / Chromium / Node / V8, this computer (OS, CPU, memory), account and connection (server, connected, local-action setting, approvals, folders, MCP servers, computer control, twins) and links. Copy all details for support, or open the data folder.
+- **Update from the app.** Check for updates, watch the download progress, then "Restart and update" to move to the latest version. The app still checks at start and every 6 hours.
+- **No direct sign-in.** The app opens on the demo; it asks you to sign in only when you do something that needs your account.
+
 ## 1.3.0
 
 Your agents can now see and control your computer, and your Chrome.
