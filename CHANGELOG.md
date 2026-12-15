@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0
+
+Your agents can now see and control your computer, and your Chrome.
+
+- **Computer control, built in.** Switch on "Computer control (built in)" on the MCP page: agents take screenshots of your screen and use the mouse and keyboard (click, drag, type, keys, scroll, windows). Every action returns a fresh screenshot and follows your device's approval setting (by default you approve each action). No extra install needed.
+- **Agents see the screenshots.** Screenshots from the desktop and from other MCP tools now reach the agent as images.
+- **aiagent3 for Chrome.** `aiagent3-chrome-extension.zip` connects your Chrome to your account: agents read and control your tabs (screenshots, page reading, real clicks and typing) with an approval window for each action and a pause switch. Install: unzip, open chrome://extensions, turn on Developer mode, Load unpacked, choose the folder.
+
 ## 1.2.0
 
 Look around first, sign in when you need to.
