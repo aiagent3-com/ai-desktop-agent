@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.11.0
+
+The app is about your Bots on this computer, and shows live when they use it.
+
+- **In use now:** when a Bot uses this computer (a task Claude Code or Codex runs here, or a call to one of its MCP tools), a bar at the top of every page shows it live, with the answer streaming. Click it to open Bots.
+- **Tasks from the web stream in the app:** a task asked on aiagent3.com for a Bot on this computer streams into that Bot's chat here, too.
+- **Built around this computer's Bots:** the Bots page lists the Bots bound to this computer first. An open Bot shows its agents and the MCP servers each one uses, then its chats.
+- **Digital twins removed:** the twins page, its board and terminal and the twin file import are gone; the app is smaller. The app opens on Bots (signed out: AI clients), and the sign-in dialog opens from the sidebar.
+
 ## 1.10.0
 
 Chats like ChatGPT, one approval instead of two, and the browser extension inside the app.
