@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.25.0
+
+**2FA codes in your account**
+- The same codes on aiagent3.com and on every computer you sign in on. The keys are kept encrypted in your account and are not shown again.
+- Keys an earlier version saved only on this computer stay there until you click "Move to my account" on the 2FA page.
+
+**Chats**
+- Write to a Bot while it works: it takes your message into account at its next step.
+- Answers show as formatted text, with buttons to copy them or try again.
+- Rename a chat, delete all chats with a Bot, or have old ones deleted after some days. New chats can know the earlier ones.
+- A message that looks like a password or key is not sent.
+
+**See where a Bot works**
+- The tab a Bot works in carries an "AI" mark, in the app's own browsers and in Chrome.
+- Chrome is opened when a Bot needs it and it is closed.
+- Bots find buttons and fields again when a page draws them anew.
+
+**All your computers together**
+- Devices on aiagent3.com shows the Bots, loops, schedules, browsers, MCP servers, waiting approvals and settings of all your computers in one place.
+
+**Loops, goals and local models**
+- Goals go on after a restart, like loops. A run that could not start is tried again.
+- Local models get along better with long tasks: broken tool calls, empty answers and repeated steps are noticed.
+
+**Fixes**
+- When the app closes during a task, the chat says so at once instead of waiting.
+- A finished answer is sent again when aiagent3.com is restarting or busy, so it is not lost.
+
 ## 1.24.0
 
 **Workspaces for other agents**
