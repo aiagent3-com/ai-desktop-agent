@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.23.0
+
+**2FA codes**
+- An authenticator inside the app: codes with the seconds they have left, one click to copy. Add an account with its key or `otpauth://` address. Keys are encrypted on this computer and never shown again; a Bot reads a code only where you allow it.
+
+**Groups for everything**
+- The app's own browsers, your connected Chrome browsers and your 2FA accounts share the same groups and categories. Your Chrome browsers now show on the Browser page too.
+
+**One aiagent3 MCP**
+- The local MCP server is now called `aiagent3` and has the tools of the app and of your whole aiagent3.com account: Bots, boards, schedules, memory, sites, teams and more. Deleting something and reading a 2FA code follow your approval setting.
+
+**Browsers that remember**
+- Sign-ins stay after the app restarts, also on sites that end them when the browser closes.
+- Records: the text of the pages these browsers show and what your Bots do in them, searchable, on this computer only (not encrypted). Switch them off per browser, delete them any time.
+- Research: Bots read several pages at once, search the records and save their conclusions as notes.
+
 ## 1.22.0
 
 **Browsers inside the app**
