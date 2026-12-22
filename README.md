@@ -30,6 +30,7 @@ An AI desktop agent is an AI assistant that does real work on a computer instead
 - **Browsers inside the app:** each keeps its own sign-ins, sorted in groups; your Bots work in them, and what they saw is searchable.
 - **2FA codes:** an authenticator on your computer, next to the browsers that use it.
 - **Loops and schedules:** repeat a task, work until a goal is done, or run Claude Code or Codex at a set time.
+- **Workspaces:** each Bot has its own folder. Fill it from the web, and let Bots hand files to each other, also between your computers.
 - **Control from other agents:** one local MCP server for the app and your aiagent3.com account, with a key, off until you turn it on.
 - **17 languages.**
 - **Quick ask:** a global shortcut opens a small window to ask your Bot anything.

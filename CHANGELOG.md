@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.24.0
+
+**Workspaces for other agents**
+- The aiagent3 MCP now has every Bot's folder: list, read, write, move, delete, copy, import, export and clone repositories. A file somebody changed in the meantime is not overwritten.
+- It reaches Bots on your other computers too. The files go straight from one computer to the other.
+
+**Files from the web**
+- On the Workspace page of aiagent3.com, upload files, folders and zips into a Bot's folder, or download them. Nothing is replaced unless you say so, and deleted files go to the recycle bin.
+
+**Bots that work together**
+- Bots write to each other, wait for answers and hand over folders. A message from a Bot never counts as your approval.
+
+**All your screens**
+- Live view and live control show any of your screens, or all of them in one picture.
+- Watch and Control are on every Bot's page. Stop on this computer shows in the browser at once, and a short network gap no longer ends the session.
+
+**Fixes**
+- Changed files with spaces or letters such as ş and ı show up again, and branch names with dots are complete.
+
 ## 1.23.0
 
 **2FA codes**
