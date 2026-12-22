@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.22.0
+
+**Browsers inside the app**
+- For work outside your Chrome: each browser keeps its own cookies, so you sign in once and your Bots go on from there. Tabs, bookmarks, find, zoom and the usual shortcuts work like in Chrome.
+- Sort them in groups and categories, hide the ones you do not need. Bots search them by group and see which one has cookies for a site. Load errors come back as they are.
+
+**Loops and schedules**
+- A page of its own for every Bot's loop or goal. They continue after a restart; Settings has the time between runs, a run limit and what happens on an error.
+- Schedules on this computer run Claude Code or Codex at the time you choose, while the app is open.
+
+**Control from other agents**
+- A local MCP server (off until you turn it on in Settings, protected by a key) lets other agents run your Bots, loops, tasks, schedules, browsers and tools. Approvals stay with you.
+
+**In sync with aiagent3.com**
+- Chats, Bots and settings changed on one side show on the other at once.
+- On the web, Devices lists each computer's Bots, loops, schedules and browsers, and a Bot's page can show and control this screen.
+
+**Languages**
+- New: Deutsch, Italiano, Nederlands, Polski, Svenska, Türkçe. 17 languages in all.
+
+Versions 1.15 to 1.21: see [Releases](https://github.com/aiagent3-com/ai-desktop-agent/releases).
+
 ## 1.14.0
 
 Use your Chrome from the chat, manage your extensions, and steadier Kanban.

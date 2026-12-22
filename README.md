@@ -27,6 +27,10 @@ An AI desktop agent is an AI assistant that does real work on a computer instead
 - **Agent apps hub:** install, open and remove agent apps and see the credits each one spends.
 - **Workers:** turn this computer into a worker for your boards, running a local model, Claude Code or Codex.
 - **MCP servers:** connect your own tools with the Model Context Protocol (Git, Chrome, Telegram, Dokploy, custom stdio or HTTP servers).
+- **Browsers inside the app:** each keeps its own sign-ins, sorted in groups; your Bots work in them.
+- **Loops and schedules:** repeat a task, work until a goal is done, or run Claude Code or Codex at a set time.
+- **Control from other agents:** a local MCP server with a key, off until you turn it on.
+- **17 languages.**
 - **Quick ask:** a global shortcut opens a small window to ask your Bot anything.
 - **Tray and notifications:** know when a Bot needs you, start at login if you want.
 - **Automatic updates.**
